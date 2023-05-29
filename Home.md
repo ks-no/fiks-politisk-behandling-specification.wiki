@@ -1,1 +1,3 @@
-Welcome to the fiks-politisk-behandling-specification wiki!
+# Dokumentasjon for Fiks Politisk Behandling V1
+
+### [Meldingstyper og skjema](Meldingstyper) 
